@@ -1,0 +1,6 @@
+{
+  "name": "Heliocentric Orrery",
+  "description": "Real-time black-and-white top-down solar system viewer with accurate ephemeris, sun-lit planetary phases, recognizable rotating Earth continents, and major moons to scale with their parent planets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

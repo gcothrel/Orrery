@@ -1,0 +1,49 @@
+{
+  "name": "heliocentric-orrery-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone offline Windows desktop app for Heliocentric Orrery",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.heliocentric.orrery",
+    "productName": "Heliocentric Orrery",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "icon.ico",
+      "app/**/*"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "Heliocentric-Orrery-Portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Heliocentric Orrery",
+      "artifactName": "Heliocentric-Orrery-Setup.exe"
+    }
+  }
+}
